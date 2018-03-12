@@ -2,7 +2,7 @@ Welcome to the ajedrez wiki!
 
 Aquí está la documentación de mi api:
 
-== Especificació ==
+== API ESCACS ==
 
 {| border="1" class="wikitable" style="border-collapse:collapse;"
 |+ API
